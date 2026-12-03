@@ -6,11 +6,11 @@
   "logo": "https://res.cloudinary.com/dqxlb29uz/image/upload/v1780267810/bwm_uploads/media-1780267810008.jpg",
   "keywords": ["whatsapp-bot", "baileys", "nodejs", "ultra-guru"],
   "env": {
-    "SESSION_ID": {
+    "SESSION_ID": {GURU~H4sIAAAAAAAAA5VUW5OiOBT+L3nFmgbkJlVdtVxUQERQUXRrH9IQIMpNCApO+d+3sKen52F3tpenkKTO+c53yXdQlLhBC9QD+TuoanyFBA1L0lcIyEBt4xjVYAQiSCCQAVTVsD9F0IPHrLvsMt9zKD4tddbo7/SxG1OawV/gfrZkklfwGIGqfctw+JuCnOpoTXGc66oYk5Y/WGq3UzlxXS9CqT9oL8K8RVSoRMFJegWPoSLENS6SaZWiHNUwW6Dehbj+GnzfCuxQd8xVnDqXYlaK9mQlTuHb4q0OTXGmMMve5sooFYrlF+HH5dmn09PdcM+FVZkHck+dWhpXx12Z32PYtJLdJImznJ3f4Tc4KVBkRqggmPRf591dq8XkIEUdR/Eu47vWlV4GmL4poWfr4/nOoabWgrfNefk14OdwnuhNtZvwVOxsI7LqG7gxsOr6XQ+Pvu/4yeJg1YcX2vsVuFt/eOX8f3hX9MPqkPfq26mYKqp2sUN9m12rxV4kPJROTJT5Rsiy2X4vfQ1+N2OLwKnY9dqK454iWm8wnunrlmks1h2+6NjrJH/l+rPbJ3xI2vp3KLf3yWXsTm5T/266AiPuiAtLYZWx+yxpUz3eeWF6XPj8Oaa6Hd8Ygn/CwmrjGtbR41LJzsOO4y8nI7ePOHpLbHcyrxLl9TnRGfVmBGTmMQI1SnBDakhwWQx70ngEYHTdoLBG5Mku2NwCr+2ou24LUu3MCfPCl95KF22LNbNN+iIE4k7JnMWV5l7BCFR1GaKmQZGBG1LW/RI1DUxQA+Q//xqBAnXkXbeh25gZgRjXDfGLtspKGH2I+nEIw7BsC7Lpi1AbFqgGMv25jQjBRdIMNLYFrMMUX5GWQtIAOYZZg34OiGoUAZnULfoZWq2MBt4dYcPzykEFI5A/9cARkAE7HvMTTpA4mmHlCftH8+02lIVV9a1ABIxA9rwmScKYF1lBGNMTXhguDvuPnwCHehEiEGcNkIHmUMXkKrlTN0e3STKfK16iaIkCPgf6MMY789EltHyt9dLKLePCTchM6FWXI8etsOzCXaHVJ3K42YzWha//UATIYHW8bWgz2i4tqaSoA8eXi5i+9Hkyw2d/b/fNsQvc6lKJ3rybbQnKV3NJQRzvSdz0FGzPBRpfuaBU7rnd1bq5NvY8m3qvQ7cIXXGIfm0Wt5tk5ZaaWTJSp7Fmo8N8uXAZ0p7IDStOcKdf1jPjXKsr0Zwf14xZUHDaTQ8+ocW9NQmauQitG9Rjht0bi9CKWeuUvFv2GZnsx1OFn24apBp+Y4yeyS/gIOB/S/cOfHAY/Rj9UuPHW/IveVQDWGg7pT6bcCsY/J2z16hJtpS996nTMpgdbxdO3C+1idcE4PH4awSqDJK4rHMgA1ylZYHACNRlOzjWLOLyN700hTY1JTkNg2ewIcpnCrY4Rw2BeQVkRpwIrDCWGHYE8l6pqg2B5CM8QBm+1RKBx98sgEoiVwcAAA==
       "description": "Required WhatsApp session string. Supports the current GURU~ format and compatible older formats.",
       "required": true
     },
-    "OWNER_NUMBER": {
+    "OWNER_NUMBER": {233594684012
       "description": "Required owner WhatsApp number in international format.",
       "required": true
     },
