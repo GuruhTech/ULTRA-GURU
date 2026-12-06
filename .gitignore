@@ -1,14 +1,11 @@
 node_modules/
-**/node_modules/
-.env
-**/.env
-config.env
-**/config.env
-.DS_Store
 *.log
+.env
+config.env
 session.json
 creds.json
+.DS_Store
 *.session
-GuruTech/Session/
-GuruTech/database/whatsasena.json
-GuruTech/database/whatsasena.json-*
+
+# Runtime database
+Guru Tech/whatsasena.json

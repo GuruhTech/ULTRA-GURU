@@ -1,48 +1,55 @@
 {
-  "name": "ULTRA GURU",
-  "description": "ULTRA GURU WhatsApp multi-device bot",
-  "website": "https://github.com/GuruhTech/ULTRA-GURU",
-  "repository": "https://github.com/GuruhTech/ULTRA-GURU.git",
-  "logo": "https://res.cloudinary.com/dqxlb29uz/image/upload/v1780267810/bwm_uploads/media-1780267810008.jpg",
-  "keywords": ["whatsapp-bot", "baileys", "nodejs", "ultra-guru"],
+  "name": "ULTRA-GURU-MD",
+  "description": "⚡ A lightning-fast WhatsApp bot with multi-device support, built on Node.js & Baileys.",
+  "website": "https://github.com/cleanplata/ULTRA-GURU-MD#readme",
+  "repository": "https://github.com/cleanplata/ULTRA-GURU-MD.git",
+  "logo": "https://raw.githubusercontent.com/xhclintohn/Music-Clips-Collection/main/images/toxicx.png",
+  "success_url": "/",
+  "keywords": [
+    "whatsapp-bot",
+    "baileys",
+    "nodejs",
+    "heroku",
+    "whatsapp bot",
+    "wa bot",
+    "ultra-guru"
+  ],
+  "scripts": {
+    "postdeploy": "echo 'ULTRA GURU has been successfully deployed✅'"
+  },
+  "build": {
+    "languages": [
+      "nodejs"
+    ]
+  },
   "env": {
-    "SESSION_ID": {
-      "description": "Required WhatsApp session string. Supports the current GURU~ format and compatible older formats.",
+    "SESSION": {
+      "description": "🔑 Required – Your WhatsApp session ID (generated after linking the bot).",
       "required": true
     },
-    "OWNER_NUMBER": {
-      "description": "Required owner WhatsApp number in international format.",
-      "required": true
+    "DEVICE": {
+      "description": "Device mode: android (default) or ios. Android uses interactive buttons; iOS uses text-only responses(for a reason). Accepted values: android, ios, default.",
+      "required": true,
+      "value": "default"
     },
-    "BOT_MODE": {
-      "description": "Default bot access mode when no saved setting exists: public, private, group, or inbox.",
-      "value": "public",
+    "HEROKU_APP_NAME": {
+      "description": "Optional – The Heroku app name you've used (needed for updating the bot).",
       "required": false
     },
-    "DEFAULT_ANTILINK_MODE": {
-      "description": "Default group anti-link mode: off, delete, warn, or kick.",
-      "value": "off",
-      "required": false
-    },
-    "DEFAULT_ANTIBOT_MODE": {
-      "description": "Default group anti-bot mode: off, warn, or remove.",
-      "value": "off",
-      "required": false
-    },
-    "DEFAULT_ANTIPROMO_MODE": {
-      "description": "Default group anti-promotion mode: off, delete, warn, or kick.",
-      "value": "off",
-      "required": false
-    },
-    "ADMIN_NOTICE_ENABLED": {
-      "description": "Post a 'make me admin' notice when group security cannot act. Disabled by default; when enabled it is rate limited to one notice per chat per cooldown.",
-      "value": "false",
-      "required": false
-    },
-    "ADMIN_NOTICE_COOLDOWN_MS": {
-      "description": "Minimum gap in milliseconds between two 'make me admin' notices in the same chat. Defaults to 21600000 (6 hours).",
-      "value": "21600000",
+    "HEROKU_API_KEY": {
+      "description": "Optional – Your Heroku API key (only needed for updating the bot).",
       "required": false
     }
-  }
+  },
+  "addons": [
+    {
+      "plan": "heroku-postgresql",
+      "as": "DATABASE"
+    }
+  ],
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ]
 }
