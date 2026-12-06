@@ -1,9 +1,8 @@
 {
   "name": "ULTRA GURU",
   "description": "⚡ A lightning-fast WhatsApp bot with multi-device support, built on Node.js & Baileys.",
-  "website": "https://github.com/xhclintohn/ULTRA GURU#readme",
-  "repository": "https://github.com/xhclintohn/ULTRA GURU.git",
-  "logo": "https://raw.githubusercontent.com/xhclintohn/Music-Clips-Collection/main/images/toxicx.png",
+  "website": "https://github.com/GuruhTech/ULTRA-GURU#readme",
+  "repository": "https://github.com/GuruhTech/ULTRA-GURU.git",
   "success_url": "/",
   "keywords": [
     "whatsapp-bot",
@@ -12,7 +11,7 @@
     "heroku",
     "whatsapp bot",
     "wa bot",
-    "toxic-md"
+    "guru-md"
   ],
   "scripts": {
     "postdeploy": "echo 'ULTRA GURU has been successfully deployed✅'"
