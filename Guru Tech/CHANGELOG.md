@@ -7,6 +7,7 @@
 - New owner-only `.statusviewdelay` command sets a 0–300 second wait before status views; the default is 0 seconds.
 - Prefix-setting commands now require the exact linked bot account, not just a sudo/developer owner flag; unauthorized attempts remain silent.
 - The main menu and connected-status card use rotating bot-owned artwork; the menu's tappable image card opens the official site, and the dashboard no longer prints a category list.
+- Root `package-lock.json` now matches the current Baileys and libsignal versions and includes Sharp's optional platform packages, fixing Heroku's `npm ci` lockfile error.
 
 ## 1.2.32
 
