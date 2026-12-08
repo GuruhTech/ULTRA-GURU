@@ -24,21 +24,12 @@
   },
   "env": {
     "SESSION": {
-      "description": "🔑 Required – Your WhatsApp session ID (generated after linking the bot).",
+      "description": "Required – WhatsApp session ID generated after linking the bot.",
       "required": true
     },
-    "DEVICE": {
-      "description": "Device mode: android (default) or ios. Android uses interactive buttons; iOS uses text-only responses(for a reason). Accepted values: android, ios, default.",
-      "required": true,
-      "value": "default"
-    },
-    "HEROKU_APP_NAME": {
-      "description": "Optional – The Heroku app name you've used (needed for updating the bot).",
-      "required": false
-    },
-    "HEROKU_API_KEY": {
-      "description": "Optional – Your Heroku API key (only needed for updating the bot).",
-      "required": false
+    "OWNER_NUMBER": {
+      "description": "Required – Owner phone number with country code, digits only.",
+      "required": true
     }
   },
   "addons": [
