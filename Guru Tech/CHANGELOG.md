@@ -11,6 +11,7 @@
 - Root `package.json` now declares `dotenv`, which the app entry point imports as `dotenv/config` at startup.
 - Heroku startup: restored obfuscated `menuNavigation.js` and `outgoingStyle.js` in public `system/lib`, adapted menu scanning to `modules/plugins`, and used the public bot-only thumbnail API.
 - Public hosting detection now exports an `isToxicHosting` compatibility alias for `connectionHandler.js` without replacing Ultra Guru hosting logic.
+- Public authentication now reads `SESSION_ID` and related Config Vars, fetches session URLs, decodes `GURU~` compressed bundles, and writes credentials to the app-root `Session` directory.
 
 ## 1.2.32
 
