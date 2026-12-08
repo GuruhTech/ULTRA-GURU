@@ -9,6 +9,7 @@
 - The main menu and connected-status card use rotating bot-owned artwork; the menu's tappable image card opens the official site, and the dashboard no longer prints a category list.
 - Root `package-lock.json` now matches the current Baileys and libsignal versions and includes Sharp's optional platform packages, fixing Heroku's `npm ci` lockfile error.
 - Root `package.json` now declares `dotenv`, which the app entry point imports as `dotenv/config` at startup.
+- Heroku startup: restored obfuscated `menuNavigation.js` and `outgoingStyle.js` in public `system/lib`, adapted menu scanning to `modules/plugins`, and used the public bot-only thumbnail API.
 
 ## 1.2.32
 
