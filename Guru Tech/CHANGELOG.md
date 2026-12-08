@@ -1,6 +1,11 @@
 
 # Changelog
 
+## Unreleased
+
+- Sensitive owner/developer/settings commands now silently ignore non-linkers, including in public mode.
+- The main menu and connected-status card use rotating bot-owned artwork; the menu's tappable image card opens the official site, and the dashboard no longer prints a category list.
+
 ## 1.2.32
 
 - **Antigroupstatus no longer punishes people who LIKE a group status** — likes (reactions) travel the same status channel as real statuses and were being mistaken for status posts, so anyone who reacted got deleted/warned/kicked. The detector now unwraps to the real content and ignores reactions, deletes, poll votes and event responses. Real group statuses are still caught as before.
