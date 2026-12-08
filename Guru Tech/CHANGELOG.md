@@ -5,6 +5,7 @@
 
 - Sensitive owner/developer/settings commands now silently ignore non-linkers, including in public mode.
 - New owner-only `.statusviewdelay` command sets a 0–300 second wait before status views; the default is 0 seconds.
+- Prefix-setting commands now require the exact linked bot account, not just a sudo/developer owner flag; unauthorized attempts remain silent.
 - The main menu and connected-status card use rotating bot-owned artwork; the menu's tappable image card opens the official site, and the dashboard no longer prints a category list.
 
 ## 1.2.32
