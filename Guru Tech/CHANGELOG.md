@@ -10,6 +10,7 @@
 - Root `package-lock.json` now matches the current Baileys and libsignal versions and includes Sharp's optional platform packages, fixing Heroku's `npm ci` lockfile error.
 - Root `package.json` now declares `dotenv`, which the app entry point imports as `dotenv/config` at startup.
 - Heroku startup: restored obfuscated `menuNavigation.js` and `outgoingStyle.js` in public `system/lib`, adapted menu scanning to `modules/plugins`, and used the public bot-only thumbnail API.
+- Public hosting detection now exports an `isToxicHosting` compatibility alias for `connectionHandler.js` without replacing Ultra Guru hosting logic.
 
 ## 1.2.32
 
