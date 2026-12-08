@@ -1,18 +1,4 @@
-
 # Changelog
-
-## Unreleased
-
-- Sensitive owner/developer/settings commands now silently ignore non-linkers, including in public mode.
-- New owner-only `.statusviewdelay` command sets a 0–300 second wait before status views; the default is 0 seconds.
-- Prefix-setting commands now require the exact linked bot account, not just a sudo/developer owner flag; unauthorized attempts remain silent.
-- The main menu and connected-status card use rotating bot-owned artwork; the menu's tappable image card opens the official site, and the dashboard no longer prints a category list.
-- Root `package-lock.json` now matches the current Baileys and libsignal versions and includes Sharp's optional platform packages, fixing Heroku's `npm ci` lockfile error.
-- Root `package.json` now declares `dotenv`, which the app entry point imports as `dotenv/config` at startup.
-- Heroku startup: restored obfuscated `menuNavigation.js` and `outgoingStyle.js` in public `system/lib`, adapted menu scanning to `modules/plugins`, and used the public bot-only thumbnail API.
-- Public hosting detection now exports an `isToxicHosting` compatibility alias for `connectionHandler.js` without replacing Ultra Guru hosting logic.
-- Public authentication now reads `SESSION_ID` and related Config Vars, fetches session URLs, decodes `GURU~` compressed bundles, and writes credentials to the app-root `Session` directory.
-- Branding restored from the clean source: connected/menu thumbnails now use the Ultra Guru and GuruTechLab assets, and the visible bot name is fixed to `ULTRA GURU` rather than inherited from `BOTNAME`.
 
 ## 1.2.32
 
@@ -25,7 +11,7 @@
 - **Downloader proxies actually rotate now** — when a direct request is blocked or dead (e.g. your host's IP is flagged), API calls and media downloads retry through up to 3 rotating proxies from the pool. API keys are never sent through free proxies.
 - **Logos fixed** — 8 logo commands were failing with "Unknown effect" (hackerneon, greenneon, colorfulneon, gradientlogo, papercut, 1917text, texteffect, lighteffect). All work now, and the logo engine handles style options and two-line effects properly.
 - **12 new logos** — `.angelwing`, `.jokerlogo`, `.avengerslogo`, `.wolflogo`, `.dragonfire`, `.dragonsteel`, `.icetext`, `.halloweenfire`, `.blueneon`, `.bluelogo`, `.neontext`, `.fireworktext`. See `.logomenu` for the full list.
-- **`.pair` fixed** — pairing no longer fails with "Logged out" after you enter the code (needs guru-baileys 1.9.3 — run `.update` first).
+- **`.pair` fixed** — pairing no longer fails with "Logged out" after you enter the code (needs toxic-baileys 1.9.3 — run `.update` first).
 
 ## 1.2.30
 
@@ -34,13 +20,13 @@
 
 ## 1.2.29
 
-- **Antigroupstatus actually works now** — group statuses are detected properly (they arrive wrapped, and in LID groups too) and deleted for real using the new fork `deleteGroupStatus`. Needs guru-baileys 1.9.2 — run `.update` first.
+- **Antigroupstatus actually works now** — group statuses are detected properly (they arrive wrapped, and in LID groups too) and deleted for real using the new fork `deleteGroupStatus`. Needs toxic-baileys 1.9.2 — run `.update` first.
 - **Stealth reworked** — with stealth on, the bot still executes everything (deletes, kicks, moderation) but sends no messages. `.stealth off` confirms as usual.
 - New **`.approve <code>`** — approve join requests by country code (e.g. `.approve 254`, multiple codes allowed).
 - New **`.approverandom <amount>`** — approve that many random pending join requests.
 - New **`.lookup`** — reply to or tag someone (or give a number) to see their username, name, LID, JID and phone. Aliases: `.stalk`, `.userinfo`.
-- **`.vote` fixed** — it was shadowed by `.poll`'s alias, and votes weren't counting (needs guru-baileys 1.9.2 for the vote fix).
-- **`.gstatus` count** — `.gstatus 3 <group link or JID> <text>` posts a group status 3 times when posting remotely. Text group statuses now show link previews (needs guru-baileys 1.9.2).
+- **`.vote` fixed** — it was shadowed by `.poll`'s alias, and votes weren't counting (needs toxic-baileys 1.9.2 for the vote fix).
+- **`.gstatus` count** — `.gstatus 3 <group link or JID> <text>` posts a group status 3 times when posting remotely. Text group statuses now show link previews (needs toxic-baileys 1.9.2).
 - **Antilink fixed in LID groups** — it no longer claims the bot isn't admin when it is.
 - **`.sticker` / `.take`** now write only the pack name on stickers (no double name).
 - **`.tomp4`** hardened — converting audio stickers no longer fails at the cleanup step, and the video loops to match the audio length.
@@ -67,8 +53,8 @@
 - `.tomp4` rebuilt: converts stickers to MP4 locally — no more dead API.
 - `.random-anime` fixed: now powered by AniList.
 - `.negro` rebuilt: darkens skin tones locally — no more dead API.
-- `.settheme` upgraded: pick from 20 color names (pink, blue, gold, teal...), any hex color, light/dark shades, doodle pattern on by default (`nodoodle` to switch it off), and `scheme <id>`. The chat background color now changes too, not just the bubbles. Needs guru-baileys 1.9.1 — run `.update` first.
-- `.setwallpaper` now works in DMs as well as groups. Needs guru-baileys 1.9.1 — run `.update` first.
+- `.settheme` upgraded: pick from 20 color names (pink, blue, gold, teal...), any hex color, light/dark shades, doodle pattern on by default (`nodoodle` to switch it off), and `scheme <id>`. The chat background color now changes too, not just the bubbles. Needs toxic-baileys 1.9.1 — run `.update` first.
+- `.setwallpaper` now works in DMs as well as groups. Needs toxic-baileys 1.9.1 — run `.update` first.
 
 ## 1.2.24
 
@@ -85,14 +71,14 @@
 
 ## 1.2.23
 
-- New `.report` command: report spam to WhatsApp. Reply to a spam message and type `.report`, or use `.report 2547xxxxxxxx` / `.report @user` to report a number. Add `block` to also block them. Works in groups too, and shows the Report ID with a copy button. Owner only. Needs guru-baileys 1.9.0 or newer — run `.update` first.
+- New `.report` command: report spam to WhatsApp. Reply to a spam message and type `.report`, or use `.report 2547xxxxxxxx` / `.report @user` to report a number. Add `block` to also block them. Works in groups too, and shows the Report ID with a copy button. Owner only. Needs toxic-baileys 1.9.0 or newer — run `.update` first.
 - Bug reports moved from `.report` to `.bug` (aliases `.feedback`, `.bugreport`). The menu now points to `.bug`.
 - `.xreport` now uses the new reporting system and shows the Report ID.
 
 ## 1.2.22
 
 - Fixed the first command in a group sometimes being ignored: WhatsApp delivers some group messages twice with the same ID (first a sender-key copy with no text, then the real message), and the duplicate filter was throwing away the real one. The filter now lets the real copy through.
-- Sessions now use guru-baileys' compact SQLite auth state: the whole session lives in one `auth.db` file instead of thousands of JSON files (22 MB down to about 3 MB), old pre-keys are pruned automatically, and your existing session migrates by itself on first start — no re-pairing. Needs guru-baileys 1.8.8 or newer — run `.update` first.
+- Sessions now use toxic-baileys' compact SQLite auth state: the whole session lives in one `auth.db` file instead of thousands of JSON files (22 MB down to about 3 MB), old pre-keys are pruned automatically, and your existing session migrates by itself on first start — no re-pairing. Needs toxic-baileys 1.8.8 or newer — run `.update` first.
 - Downloaders rebuilt: every downloader now tries several sources in order until one works (YouTube audio/video, TikTok, Pinterest, Instagram, Facebook, Twitter/X, Spotify and more), with a local yt-dlp fallback for YouTube. Dead APIs removed.
 - New downloaders: `.douyin`, `.applemusic`, `.terabox`, `.mega`, `.gdrive`, `.sfile`, `.ttimg`, `.videy`, `.aio`.
 - New search commands: `.ttstalk`, `.twstalk`, `.ytstalk`, `.robloxstalk`, `.pinstalk`, `.amfinder`.
@@ -105,12 +91,12 @@
 
 ## 1.2.21
 
-- New `.settheme` command: set a WhatsApp chat theme on the current chat or group. `.settheme list` shows the themes, `.settheme 2` picks one by number (or use the name, like `.settheme emerald`), `.settheme color FF0000` sets a solid color background (add `doodle` for the pattern), and `.settheme clear` removes it. Works on a group JID or invite link too, like `.setwallpaper`. The bot must be a group admin. Needs guru-baileys 1.8.7 or newer — run `.update` first.
+- New `.settheme` command: set a WhatsApp chat theme on the current chat or group. `.settheme list` shows the themes, `.settheme 2` picks one by number (or use the name, like `.settheme emerald`), `.settheme color FF0000` sets a solid color background (add `doodle` for the pattern), and `.settheme clear` removes it. Works on a group JID or invite link too, like `.setwallpaper`. The bot must be a group admin. Needs toxic-baileys 1.8.7 or newer — run `.update` first.
 - `.sticker` now works when you caption an image or video with the command, not only when you reply to one.
 
 ## 1.2.20
 
-- `.vv` / `.vvx` can now retrieve a view-once long after it was sent — up to 24 hours. They check the guru-baileys sender-copy cache first, instead of only the bot message store which kept just the last 20 messages per chat (that is why retrieval used to fail after a few minutes in busy chats). Needs guru-baileys 1.8.6 or newer.
+- `.vv` / `.vvx` can now retrieve a view-once long after it was sent — up to 24 hours. They check the toxic-baileys sender-copy cache first, instead of only the bot message store which kept just the last 20 messages per chat (that is why retrieval used to fail after a few minutes in busy chats). Needs toxic-baileys 1.8.6 or newer.
 
 ## 1.2.19
 
@@ -120,16 +106,16 @@
 
 ## 1.2.18
 
-- `.pair` rebuilt on guru-baileys' new `startPairing` handler: the code comes back fast (no more 3-second sleep or slow number check before asking WhatsApp), the socket stays alive until you actually link instead of dying after 10 seconds, and once paired the session ID is sent to that number's DM with a copy button. Needs guru-baileys 1.8.5 or newer.
+- `.pair` rebuilt on toxic-baileys' new `startPairing` handler: the code comes back fast (no more 3-second sleep or slow number check before asking WhatsApp), the socket stays alive until you actually link instead of dying after 10 seconds, and once paired the session ID is sent to that number's DM with a copy button. Needs toxic-baileys 1.8.5 or newer.
 - Fixed welcome messages silently doing nothing when the developer rejoined a group: the auto-promote check could exit the whole group-events handler before the welcome block ran.
 - Welcome messages no longer wait on profile-picture lookups they do not need, so they land right after a member joins.
 - Removed the welcome card; welcome messages are text again (or the group custom image / member profile picture when those options are set).
-- Antiviewonce now runs on guru-baileys new `handleViewOnce` handler: view-once media is detected and downloaded the moment it arrives, and when WhatsApp withholds the media keys it is recovered from the sender own keyed copy automatically. Needs guru-baileys 1.8.5 or newer.
+- Antiviewonce now runs on toxic-baileys new `handleViewOnce` handler: view-once media is detected and downloaded the moment it arrives, and when WhatsApp withholds the media keys it is recovered from the sender own keyed copy automatically. Needs toxic-baileys 1.8.5 or newer.
 - `.setwallpaper` no longer zooms: the image is fitted onto a 1080x1920 portrait canvas with a blurred fill before upload, so square and landscape images fill the chat background without being cropped.
 
 ## 1.2.17
 
-- New `.setwallpaper` command (alias `.setwall`): reply to an image or send one with the caption to set it as the group's chat wallpaper. In a group it sets that group; from DM add the group JID or invite link, like `.setwall 120363000000000000@g.us`. The bot has to be in the group and an admin, since WhatsApp only lets admins change a group's theme. Needs guru-baileys 1.8.4 or newer for the wallpaper media type.
+- New `.setwallpaper` command (alias `.setwall`): reply to an image or send one with the caption to set it as the group's chat wallpaper. In a group it sets that group; from DM add the group JID or invite link, like `.setwall 120363000000000000@g.us`. The bot has to be in the group and an admin, since WhatsApp only lets admins change a group's theme. Needs toxic-baileys 1.8.4 or newer for the wallpaper media type.
 
 ## 1.2.16
 
@@ -167,8 +153,8 @@
 
 ## 1.2.11
 
-- New domain links: the trial check now calls the Nyx Hosting API on hosting.nyxtech.web.id instead of hosting.gurux.tech, and the expiry and renewal messages now point at hosting.nyxtech.web.id. Both addresses serve the same site, so the trial check and the renewal flow work exactly as before.
-- MainBot site: the `.script` command now shows https://hosting.nyxtech.web.id as the bot site instead of https://gurux.tech.
+- New domain links: the trial check now calls the Nyx Hosting API on hosting.nyxtech.web.id instead of hosting.toxicx.tech, and the expiry and renewal messages now point at hosting.nyxtech.web.id. Both addresses serve the same site, so the trial check and the renewal flow work exactly as before.
+- MainBot site: the `.script` command now shows https://hosting.nyxtech.web.id as the bot site instead of https://toxicx.tech.
 
 ## 1.2.10
 
@@ -199,7 +185,7 @@
 
 ## 1.2.5
 
-- LID handling: replying to a message in a DM with `.ban` no longer returns a LID. Quoted senders are now resolved from the original stored message (in-memory store and saved message record, using the original key's phone-number identity) and, in a DM, from the DM chat itself, with the new `resolveQuotedJid` helper in `lib/lidResolver.js` and a 4 second cap in `src/guruCore.js` so an unresolvable quoted LID never stalls a message.
+- LID handling: replying to a message in a DM with `.ban` no longer returns a LID. Quoted senders are now resolved from the original stored message (in-memory store and saved message record, using the original key's phone-number identity) and, in a DM, from the DM chat itself, with the new `resolveQuotedJid` helper in `lib/lidResolver.js` and a 4 second cap in `src/ultraGuru.js` so an unresolvable quoted LID never stalls a message.
 - LID handling: `.ban` no longer stores a LID as a banned number. A quoted or mentioned target that is still a LID after every resolver has run now gets the clear "couldn't resolve" message instead of banning the 15-digit LID as if it were a phone number, matching the `.addsudo` behaviour from 1.2.4. Group replies are unchanged: the DM chat fallback only runs outside groups, and group quoted targets still resolve through Baileys lidMapping, the stored map and fresh group metadata.
 
 ## 1.2.4
