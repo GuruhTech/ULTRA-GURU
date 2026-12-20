@@ -15,7 +15,7 @@
     "@ffmpeg-installer/ffmpeg": "1.1.0",
     "@hapi/boom": "^10.0.1",
     "@vitalets/google-translate-api": "^9.2.0",
-    "@whiskeysockets/baileys": "github:xhclintohn/Baileys#test",
+    "@whiskeysockets/baileys": "npm:gurutechlab@latest",
     "acrcloud": "^1.2.0",
     "awesome-phonenumber": "^6.2.0",
     "axios": "1.21.0",
@@ -45,11 +45,10 @@
     "adm-zip": "^0.5.16",
     "@napi-rs/canvas": "^0.1.70",
     "https-proxy-agent": "^7.0.6",
-    "cheerio": "^1.0.0"
-  },
-  "optionalDependencies": {
-    "bufferutil": "^4.0.8",
-    "canvas": "^2.11.2",
-    "canvacord": "^5.4.10"
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "@img/sharp-linux-x64": "0.34.5",
+    "@img/sharp-libvips-linux-x64": "1.2.4",
+    "@ffmpeg-installer/linux-x64": "4.1.0"
   }
 }

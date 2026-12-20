@@ -153,8 +153,8 @@
 
 ## 1.2.11
 
-- New domain links: the trial check now calls the Nyx Hosting API on hosting.nyxtech.web.id instead of hosting.toxicx.tech, and the expiry and renewal messages now point at hosting.nyxtech.web.id. Both addresses serve the same site, so the trial check and the renewal flow work exactly as before.
-- MainBot site: the `.script` command now shows https://hosting.nyxtech.web.id as the bot site instead of https://toxicx.tech.
+- New domain links: the trial check now calls the Nyx Hosting API on hosting.nyxtech.web.id instead of the previous hosting domain, and the expiry and renewal messages now point at hosting.nyxtech.web.id. Both addresses serve the same site, so the trial check and the renewal flow work exactly as before.
+- MainBot site: the `.script` command now shows https://hosting.nyxtech.web.id as the bot site instead of the previous site.
 
 ## 1.2.10
 
@@ -185,7 +185,7 @@
 
 ## 1.2.5
 
-- LID handling: replying to a message in a DM with `.ban` no longer returns a LID. Quoted senders are now resolved from the original stored message (in-memory store and saved message record, using the original key's phone-number identity) and, in a DM, from the DM chat itself, with the new `resolveQuotedJid` helper in `lib/lidResolver.js` and a 4 second cap in `src/ultraGuru.js` so an unresolvable quoted LID never stalls a message.
+- LID handling: replying to a message in a DM with `.ban` no longer returns a LID. Quoted senders are now resolved from the original stored message (in-memory store and saved message record, using the original key's phone-number identity) and, in a DM, from the DM chat itself, with the new `resolveQuotedJid` helper in `lib/lidResolver.js` and a 4 second cap in `src/toxic.js` so an unresolvable quoted LID never stalls a message.
 - LID handling: `.ban` no longer stores a LID as a banned number. A quoted or mentioned target that is still a LID after every resolver has run now gets the clear "couldn't resolve" message instead of banning the 15-digit LID as if it were a phone number, matching the `.addsudo` behaviour from 1.2.4. Group replies are unchanged: the DM chat fallback only runs outside groups, and group quoted targets still resolve through Baileys lidMapping, the stored map and fresh group metadata.
 
 ## 1.2.4

@@ -1,9 +1,9 @@
 {
   "name": "ULTRA GURU",
   "description": "⚡ A lightning-fast WhatsApp bot with multi-device support, built on Node.js & Baileys.",
-  "website": "https://github.com/GuruhTech/ULTRA-GURU#readme",
-  "repository": "https://github.com/GuruhTech/ULTRA-GURU.git",
-  "logo": "https://raw.githubusercontent.com/GuruhTech/ULTRA-GURU/main/Guru%20Tech/ultra-guru.jpg",
+  "website": "https://github.com/xhclintohn/ULTRA GURU#readme",
+  "repository": "https://github.com/xhclintohn/ULTRA GURU.git",
+  "logo": "https://raw.githubusercontent.com/cleanplata/ULTRA-GURU-MD/main/Guru%20Tech/ultra-guru.jpg",
   "success_url": "/",
   "keywords": [
     "whatsapp-bot",
@@ -12,7 +12,7 @@
     "heroku",
     "whatsapp bot",
     "wa bot",
-    "toxic-md"
+    "ultra-guru"
   ],
   "scripts": {
     "postdeploy": "echo 'ULTRA GURU has been successfully deployed✅'"
@@ -24,12 +24,13 @@
   },
   "env": {
     "SESSION": {
-      "description": "Required – WhatsApp session ID generated after linking the bot.",
+      "description": "🔑 Required – Your WhatsApp session ID (generated after linking the bot).",
       "required": true
     },
-    "OWNER_NUMBER": {
-      "description": "Required – Owner phone number with country code, digits only.",
-      "required": true
+    "DEVICE": {
+      "description": "Device mode: android (default) or ios. Android uses interactive buttons; iOS uses text-only responses(for a reason). Accepted values: android, ios, default.",
+      "required": true,
+      "value": "default"
     }
   },
   "addons": [
