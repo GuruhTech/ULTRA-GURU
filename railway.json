@@ -1,5 +1,5 @@
 {
-  "$schema": "https://railway.app/railway.schema.json",
+  "$schema": "https://railway.com/railway.schema.json",
   "build": {
     "builder": "NIXPACKS",
     "nixpacksPlan": {
@@ -18,20 +18,6 @@
   },
   "deploy": {
     "startCommand": "npm start",
-    "restartPolicy": "ON_FAILURE",
-    "environmentVariables": {
-      "PORT": "10000",
-      "SESSION": {
-        "description": "Enter the WhatsApp session ID from the linking website",
-        "required": true,
-        "value": ""
-      }
-    },
-    "volumes": [
-      {
-        "name": "session_data",
-        "path": "/app/Guru Tech/Session"
-      }
-    ]
+    "restartPolicyType": "ON_FAILURE"
   }
 }
