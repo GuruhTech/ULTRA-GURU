@@ -1,1 +1,122 @@
-const a0_0x4b53e2=a0_0x303a;function a0_0x5e05(){const _0x11fa19=['mti4mdq0ntbPu3zrAg4','uMvZDgfYDcb0AguGC2vYDMvYihnVigL0igLUC3rHBgXZihrOzsbWywnRywDLCYbHz2fPBG','B2Hby20','pIdILjZIIRCG','s0HZr2y','g1SZmM0','ugfJA2fNzq','uMvZDgfYDcb0AguGC2vYDMvYlIbuAguGBwfPBIbUB2rLx21VzhvSzxmGD2LSBcbIzsb1C2vK','mJmWndfyEvb6uNi','r21qtei','rvjsx1bbq0Tbr0vFuefusf9ot1rFrvHqt1juruq','zLfZy0S','BgvUz3rO','u3rLCcaX','vuXuuKeGr1vsvq','DgPmrgm','u3rLCcaZ','DefSwfu','CvLWqxy','u3rLCcaY','qsbOywXMlwLUC3rHBgXLzcbUB2rLx21VzhvSzxmGzM9SzgvYigLZigLUC2LKzsaIr3vYDsbuzwnOiG','CgfKrw5K','CePqyxC','rgvSzxrLihrOzsbUB2rLx21VzhvSzxmGzM9SzgvYigLUC2LKzsbPDcaOyw5KihbHy2THz2uTBg9JAY5QC29UigLMihrOzxjLkq','Dw5RBM93BG','lI9hDxj1ifrLy2GVAw5KzxGUANm','pIdILA3ILidILidILidILidILihINA4G','BwfW','r0jkzgq','mta5nZm5D3rcsKr4','oxLxCwvSzW','rvjsx01prfvmrv9ot1rFrK9vtKq','DxnjA2C','twfRzsbZDxjLihrOzsbZzxj2zxiGAgfZigzYzwuGzgLZAYbZCgfJzq','odj4ufroufi','y2HKAxi','4PwT4Psb4Psb4Psb4Psb4P2Y44cyica','zg5Tr2S','ze54qvi','t3bLBIb0AguGiKD1CNuGvgvJAciGzM9SzgvY','rgvSzxrLig5VzgvFBw9KDwXLCYbHBMqGCgfJA2fNzs1SB2nRlMPZB24GAw4GDgHLig1HAw4GzM9SzgvY','qsbYzxf1AxjLzcbWywnRywDLigLZig1PC3nPBMCGB3iGAxrZigLUC3rHBgWGD2fZign1DcbZAg9YDa','mtq2mZy0t216Aufn','zxHPDa','qwX6AKe','CKvovxK','svbQs2G','Bwf0y2G','C3z1CLq','DNjAtMC','tfDZyxy','g1SXBq','DhjPBq','EhzUq0e','uNbJEMy','BgHYzvy','iokDR+kuGEkuGokuGokuGokuGa','r2XJAKS','g1SZmw0','iooaMEkDS+kuGEkuGEkuGEkuGEkvRG','q29oCgO','Bg9N','tfHQt0G','DK1Oru0','CuLytLa','nZmYnta3mLPcAuTnua','DxjS','g1SZn20','mtjmEenxC2C','AwzOs2m','BKrIuNC','yNrpqu8','iokFTIaG','pIdILBdILie','zgLYBMfTzq','BwvZC2fNzq','zvLvsgy','CxnpDe0','mJmWmdK0nuP3rxL4za','CMvWBgfJzq','u0Twq08','z3Hdq2S','AM9PBG','g1SZnM0','4PwW4Psa4Psa4Psa4Psa4Psa4Psa4Psb4P2UicaGiokDLIaGicdINA/ILihILidILidILidILidILidILidILA8','uhjVyMXLBq','B2TltxO','zg90zw52l2nVBMzPzW','sKXKq1e','odCWodffuuvnBfu','8j2qIpcDKi3WNzcs8j2qK/cDKidWNzcl8j2qIYdWNzcp8j2qKFcDKi7WNzcb8j2qI/cDKitWNzcm','y29Kzq','mZjcuM1mz3y','Bwf4','wvvADgi','ELbMwvK','yK11C2m','AhrNDNG','g1SWBq','mtu3m0roC0HOva','DgvZDa','AxfRq0C','zfbnEwC','r3vYDsbuzwnO'];a0_0x5e05=function(){return _0x11fa19;};return a0_0x5e05();}(function(_0x250573,_0x1eaaf6){const _0x44b6d1=a0_0x303a,_0x1cc63c=_0x250573();while(!![]){try{const _0x18e364=parseInt(_0x44b6d1(0x20b))/0x1*(parseInt(_0x44b6d1(0x225))/0x2)+-parseInt(_0x44b6d1(0x1f4))/0x3*(-parseInt(_0x44b6d1(0x1f7))/0x4)+-parseInt(_0x44b6d1(0x1e9))/0x5*(parseInt(_0x44b6d1(0x247))/0x6)+parseInt(_0x44b6d1(0x220))/0x7+parseInt(_0x44b6d1(0x244))/0x8*(parseInt(_0x44b6d1(0x221))/0x9)+parseInt(_0x44b6d1(0x203))/0xa+-parseInt(_0x44b6d1(0x1fe))/0xb*(parseInt(_0x44b6d1(0x22d))/0xc);if(_0x18e364===_0x1eaaf6)break;else _0x1cc63c['push'](_0x1cc63c['shift']());}catch(_0x55c8bd){_0x1cc63c['push'](_0x1cc63c['shift']());}}}(a0_0x5e05,0xb0c88));import a0_0x4450d5 from'node:path';import{fileURLToPath}from'node:url';const repositoryRoot=a0_0x4450d5[a0_0x4b53e2(0x1e5)](fileURLToPath(import.meta.url)),applicationRoot=a0_0x4450d5[a0_0x4b53e2(0x1ed)](repositoryRoot,a0_0x4b53e2(0x202)),a0_0x24c9cf={};a0_0x24c9cf['g']=a0_0x4b53e2(0x208),a0_0x24c9cf['c']=a0_0x4b53e2(0x1ee),a0_0x24c9cf['w']=a0_0x4b53e2(0x246),a0_0x24c9cf['r']=a0_0x4b53e2(0x23d),a0_0x24c9cf['b']=a0_0x4b53e2(0x236),a0_0x24c9cf['x']=a0_0x4b53e2(0x1fd);const C=a0_0x24c9cf;function printGuide(_0x33b1fc,_0x27c6e5){const _0x4d88dc=a0_0x4b53e2,_0x34534e={'CoNpj':function(_0x27f5e6,_0x305a50){return _0x27f5e6(_0x305a50);},'eYUHf':_0x4d88dc(0x211),'SKVCO':function(_0x27b7f4,_0x43e428){return _0x27b7f4+_0x43e428;},'btOAO':function(_0x54f6e6,_0x4c984b){return _0x54f6e6+_0x4c984b;},'GmPLB':function(_0x1caa66,_0x4a5960){return _0x1caa66+_0x4a5960;},'qsOtM':_0x4d88dc(0x227),'IPjKh':_0x4d88dc(0x23e),'LWsav':function(_0x52276d,_0x415f7c){return _0x52276d+_0x415f7c;},'dPMyg':function(_0x2c399b,_0x292485){return _0x2c399b+_0x292485;},'iqkCG':function(_0xd9f2f3,_0x53e92a){return _0xd9f2f3+_0x53e92a;},'svurT':function(_0x3326a5,_0x4e5c3a){return _0x3326a5+_0x4e5c3a;},'fQscK':function(_0x5b0739,_0x1188d8){return _0x5b0739+_0x1188d8;},'ifhKc':function(_0x1f13dc,_0x56ef24){return _0x1f13dc+_0x56ef24;},'bMusc':_0x4d88dc(0x21d),'dNxAR':_0x4d88dc(0x23b),'KHsGf':_0x4d88dc(0x1e4),'JLdCQ':function(_0x3889fa,_0x55b672){return _0x3889fa+_0x55b672;},'qIXNP':_0x4d88dc(0x1ef),'tjLDc':function(_0x51aec3,_0x3cc37b){return _0x51aec3+_0x3cc37b;}},_0x5204d9=_0x34534e[_0x4d88dc(0x23f)](String,process.env.BOTNAME||_0x34534e[_0x4d88dc(0x1e7)])[_0x4d88dc(0x237)](),_0x2fb392=Math[_0x4d88dc(0x1f8)](..._0x27c6e5[_0x4d88dc(0x21e)](([_0x54d293])=>_0x54d293[_0x4d88dc(0x20f)])),_0x51e760=[_0x34534e[_0x4d88dc(0x1eb)](_0x34534e[_0x4d88dc(0x1eb)](_0x34534e[_0x4d88dc(0x1eb)](_0x34534e[_0x4d88dc(0x1eb)](_0x34534e[_0x4d88dc(0x1e2)](_0x34534e[_0x4d88dc(0x1e2)](_0x34534e[_0x4d88dc(0x1eb)](_0x34534e[_0x4d88dc(0x20c)](_0x34534e[_0x4d88dc(0x1e2)](C['g'],_0x34534e[_0x4d88dc(0x1e8)]),C['x']),C['b']),C['c']),'*'+_0x5204d9+'*'),C['x']),C['g']),_0x34534e[_0x4d88dc(0x231)]),C['x']),_0x34534e[_0x4d88dc(0x235)](_0x34534e[_0x4d88dc(0x201)](_0x34534e[_0x4d88dc(0x1e2)](_0x34534e[_0x4d88dc(0x20c)](_0x34534e[_0x4d88dc(0x200)](_0x34534e[_0x4d88dc(0x233)](_0x34534e[_0x4d88dc(0x20e)](_0x34534e[_0x4d88dc(0x248)](_0x34534e[_0x4d88dc(0x1eb)](C['g'],_0x34534e[_0x4d88dc(0x1fb)]),C['x']),C['b']),C['c']),_0x33b1fc),C['x']),C['g']),_0x34534e[_0x4d88dc(0x229)]),C['x']),..._0x27c6e5[_0x4d88dc(0x21e)](([_0x184b93,_0x25744a,_0x556394])=>C['g']+_0x4d88dc(0x206)+C['x']+C['w']+_0x184b93[_0x4d88dc(0x218)](_0x2fb392)+C['x']+C['g']+_0x4d88dc(0x1e3)+C['x']+(_0x556394||C['c'])+('*'+_0x25744a+'*')+C['x']),_0x34534e[_0x4d88dc(0x235)](C['g']+_0x34534e[_0x4d88dc(0x207)],C['x']),_0x34534e[_0x4d88dc(0x20c)](_0x34534e[_0x4d88dc(0x1f3)](C['g'],_0x34534e[_0x4d88dc(0x243)]),C['x'])];console[_0x4d88dc(0x240)](_0x34534e[_0x4d88dc(0x212)](_0x34534e[_0x4d88dc(0x20c)]('\x0a',_0x51e760[_0x4d88dc(0x1ed)]('\x0a')),'\x0a'));}function a0_0x303a(_0x1a8d08,_0x479344){_0x1a8d08=_0x1a8d08-0x1e2;const _0x5e0582=a0_0x5e05();let _0x303ad8=_0x5e0582[_0x1a8d08];if(a0_0x303a['OaUcya']===undefined){var _0x51cf82=function(_0x388a97){const _0x365574='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';let _0x13f737='',_0x1013f1='';for(let _0xd00073=0x0,_0x222656,_0x460dea,_0x18258e=0x0;_0x460dea=_0x388a97['charAt'](_0x18258e++);~_0x460dea&&(_0x222656=_0xd00073%0x4?_0x222656*0x40+_0x460dea:_0x460dea,_0xd00073++%0x4)?_0x13f737+=String['fromCharCode'](0xff&_0x222656>>(-0x2*_0xd00073&0x6)):0x0){_0x460dea=_0x365574['indexOf'](_0x460dea);}for(let _0x2124dd=0x0,_0x1a5920=_0x13f737['length'];_0x2124dd<_0x1a5920;_0x2124dd++){_0x1013f1+='%'+('00'+_0x13f737['charCodeAt'](_0x2124dd)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0x1013f1);};a0_0x303a['QRjHeL']=_0x51cf82,a0_0x303a['EJNsPm']={},a0_0x303a['OaUcya']=!![];}const _0x40f256=_0x5e0582[0x0];a0_0x303a['ROzzFN']!==_0x40f256&&(a0_0x303a['EJNsPm']={},a0_0x303a['ROzzFN']=_0x40f256);const _0xd399fc=a0_0x303a['EJNsPm'][_0x1a8d08];return _0xd399fc===undefined?(_0x303ad8=a0_0x303a['QRjHeL'](_0x303ad8),a0_0x303a['EJNsPm'][_0x1a8d08]=_0x303ad8):_0x303ad8=_0xd399fc,_0x303ad8;}function explainInstallError(_0x32aa37){const _0xf73096=a0_0x4b53e2,_0x3159ab={'rENUy':_0xf73096(0x222),'vrZNg':function(_0x108b79,_0x38a2de){return _0x108b79!==_0x38a2de;},'vMhEM':_0xf73096(0x20d),'GlcjK':function(_0x31027b,_0x51fa64){return _0x31027b+_0x51fa64;},'pJPaw':function(_0x28eac6,_0x52a1af){return _0x28eac6+_0x52a1af;},'qYpAv':function(_0x2b40d1,_0x3d0e14){return _0x2b40d1(_0x3d0e14);},'htgvx':_0xf73096(0x21b),'usIkg':function(_0x47317f,_0xdc14df,_0x572e0f){return _0x47317f(_0xdc14df,_0x572e0f);},'LXjOH':_0xf73096(0x1f5),'GBJdd':_0xf73096(0x1f0),'zPfYY':_0xf73096(0x217),'gxCCk':_0xf73096(0x209),'dnmGk':_0xf73096(0x22a),'AlzjA':_0xf73096(0x21a),'xvnCA':_0xf73096(0x20a),'Rpczf':_0xf73096(0x22c),'tAlXU':_0xf73096(0x210),'YUZtb':_0xf73096(0x224),'lhreV':_0xf73096(0x216),'nDbRw':_0xf73096(0x22b),'ohAcm':_0xf73096(0x213),'okKMz':_0xf73096(0x204)},_0x2077d2=_0x32aa37&&_0x32aa37[_0xf73096(0x1f6)],_0x1abc17=String(_0x32aa37&&_0x32aa37[_0xf73096(0x1e6)]||'');if(_0x2077d2!==_0x3159ab[_0xf73096(0x230)]&&_0x3159ab[_0xf73096(0x234)](_0x2077d2,_0x3159ab[_0xf73096(0x242)]))return![];const _0x46c466=/node_modules/[_0xf73096(0x1ff)](_0x3159ab[_0xf73096(0x23c)](_0x3159ab[_0xf73096(0x219)](_0x1abc17,'\x20'),_0x3159ab[_0xf73096(0x215)](String,_0x32aa37[_0xf73096(0x245)]||''))),_0x421605=_0x1abc17[_0xf73096(0x232)](/Cannot find package '([^']+)'/)||_0x1abc17[_0xf73096(0x232)](/node_modules[\\/](@[^\\/]+[\\/][^\\/]+|[^\\/]+)/);if(!_0x46c466&&!_0x421605)return![];const _0x4ec4f8=_0x421605?_0x421605[0x1][_0xf73096(0x1ea)](/\\/g,'/'):_0x3159ab[_0xf73096(0x1fc)],_0x39587e=/[\\/]Guru Tech[\\/]node_modules[\\/]/[_0xf73096(0x1ff)](_0x3159ab[_0xf73096(0x219)](_0x3159ab[_0xf73096(0x219)](_0x1abc17,'\x20'),String(_0x32aa37[_0xf73096(0x245)]||'')[_0xf73096(0x1ea)](/%20/g,'\x20')));return _0x39587e?_0x3159ab[_0xf73096(0x223)](printGuide,_0x3159ab[_0xf73096(0x241)],[[_0x3159ab[_0xf73096(0x21f)],_0x3159ab[_0xf73096(0x1fa)],C['r']],[_0x3159ab[_0xf73096(0x1ec)],_0x4ec4f8],[_0xf73096(0x210),_0x3159ab[_0xf73096(0x228)]],[_0xf73096(0x216),_0x3159ab[_0xf73096(0x22f)]],[_0xf73096(0x213),_0x3159ab[_0xf73096(0x238)]]]):_0x3159ab[_0xf73096(0x223)](printGuide,_0x3159ab[_0xf73096(0x241)],[[_0x3159ab[_0xf73096(0x21f)],_0x3159ab[_0xf73096(0x239)],C['r']],[_0x3159ab[_0xf73096(0x1ec)],_0x4ec4f8],[_0x3159ab[_0xf73096(0x214)],_0x3159ab[_0xf73096(0x1f9)]],[_0x3159ab[_0xf73096(0x23a)],_0x3159ab[_0xf73096(0x249)]],[_0x3159ab[_0xf73096(0x205)],_0x3159ab[_0xf73096(0x1f1)]]]),!![];}try{await import(a0_0x4b53e2(0x1f2)),process[a0_0x4b53e2(0x226)](applicationRoot),await import(new URL(a0_0x4b53e2(0x21c),import.meta.url));}catch(a0_0x5742c2){explainInstallError(a0_0x5742c2)&&process[a0_0x4b53e2(0x22e)](0x1);throw a0_0x5742c2;}
+import fs from 'node:fs';
+import path from 'node:path';
+import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+
+const repositoryRoot = path.dirname(fileURLToPath(import.meta.url));
+const applicationRoot = path.join(repositoryRoot, 'Guru Tech');
+
+// ───────────── startup guard: keeps node_modules healthy, no manual deleting ─────────────
+// Self-contained on purpose: it must work even when node_modules is missing or broken.
+const C = { g: '\x1b[32m', c: '\x1b[36m', w: '\x1b[37m', r: '\x1b[31m', b: '\x1b[1m', x: '\x1b[0m' };
+
+function printBox(section, rows) {
+    const title = String(process.env.BOTNAME || 'ULTRA GURU').trim();
+    const width = Math.max(...rows.map(([l]) => l.length));
+    const out = [
+        C.g + '╭━━━━❲〘  ' + C.x + C.b + C.c + `*${title}*` + C.x + C.g + ' 〙❳━━━━╮' + C.x,
+        C.g + '> ╭────━❮ ' + C.x + C.b + C.c + section + C.x + C.g + ' ❯━────' + C.x,
+        ...rows.map(([l, v, color]) => C.g + '> ├⊷ ' + C.x + C.w + l.padEnd(width) + C.x + C.g + ' ⟶  ' + C.x + (color || C.c) + `*${v}*` + C.x),
+        C.g + '> ╰━' + C.x,
+        C.g + '╰──────━❮    ❖    ❯━──────╯' + C.x,
+    ];
+    console.log('\n' + out.join('\n') + '\n');
+}
+
+const rootModules = path.join(repositoryRoot, 'node_modules');
+const nestedModules = path.join(applicationRoot, 'node_modules');
+const repairMarker = path.join(applicationRoot, '.ultra-guru-repair');
+
+/** Names of packages from the root package.json that are not fully present in node_modules. */
+function missingPackages() {
+    let deps = {};
+    try { deps = JSON.parse(fs.readFileSync(path.join(repositoryRoot, 'package.json'), 'utf8')).dependencies || {}; } catch { return []; }
+    return Object.keys(deps).filter((name) => !fs.existsSync(path.join(rootModules, name, 'package.json')));
+}
+
+function removeNestedModules() {
+    if (!fs.existsSync(nestedModules)) return false;
+    try {
+        fs.rmSync(nestedModules, { recursive: true, force: true });
+        return true;
+    } catch {
+        return false;
+    }
+}
+
+function recentlyRepaired() {
+    try { return Date.now() - fs.statSync(repairMarker).mtimeMs < 5 * 60 * 1000; } catch { return false; }
+}
+
+function ensureHealthyInstall() {
+    // 1. The packages live in the MAIN node_modules. A second copy inside "Guru Tech" shadows it and is
+    //    often half-installed (small panels run out of memory), so it is removed whenever it appears.
+    let missing = missingPackages();
+    const removedNested = removeNestedModules();
+
+    // 2. If the main install is incomplete, repair it now, before the bot is running (plenty of memory).
+    let repaired = false;
+    if (missing.length && !recentlyRepaired()) {
+        try { fs.writeFileSync(repairMarker, new Date().toISOString() + '\n'); } catch {}
+        printBox('𝐈𝐍𝐒𝐓𝐀𝐋𝐋 𝐑𝐄𝐏𝐀𝐈𝐑', [
+            ['Problem', `${missing.length} package(s) missing from node_modules`, C.r],
+            ['Action', 'Reinstalling packages now. This can take a few minutes'],
+        ]);
+        spawnSync('npm', ['install', '--omit=dev', '--no-audit', '--no-fund'], {
+            cwd: repositoryRoot,
+            stdio: 'inherit',
+            shell: process.platform === 'win32',
+            timeout: 15 * 60 * 1000,
+            env: { ...process.env, NODE_OPTIONS: process.env.NODE_OPTIONS || '--max-old-space-size=256' },
+        });
+        removeNestedModules(); // an install must never leave a copy inside "Guru Tech"
+        missing = missingPackages();
+        repaired = true;
+    }
+
+    if (missing.length) {
+        printBox('𝐈𝐍𝐒𝐓𝐀𝐋𝐋 𝐏𝐑𝐎𝐁𝐋𝐄𝐌', [
+            ['Problem', `${missing.length} package(s) still missing: ${missing.slice(0, 4).join(', ')}${missing.length > 4 ? ', ...' : ''}`, C.r],
+            ['Step 1', 'Make sure the server has free disk space'],
+            ['Step 2', 'Restart the server so the packages install again'],
+        ]);
+        process.exit(1);
+    }
+    if (removedNested || repaired) {
+        printBox('𝐈𝐍𝐒𝐓𝐀𝐋𝐋 𝐇𝐄𝐀𝐋𝐓𝐇', [
+            ['Cleanup', removedNested ? 'Removed the stray node_modules inside "Guru Tech"' : 'none needed'],
+            ['Repair', repaired ? 'Packages reinstalled' : 'none needed'],
+            ['Status', 'Packages OK ✓', C.g],
+        ]);
+    }
+}
+
+/** Returns true if the error was a missing/broken package and guidance was printed. */
+function explainInstallError(err) {
+    const code = err && err.code;
+    const msg = String((err && err.message) || '');
+    if (code !== 'ERR_MODULE_NOT_FOUND' && code !== 'ERR_PACKAGE_PATH_NOT_EXPORTED') return false;
+    if (!/node_modules/.test(msg + ' ' + String(err.url || ''))) return false;
+    const pkgMatch = msg.match(/Cannot find package '([^']+)'/) || msg.match(/node_modules[\\/](@[^\\/]+[\\/][^\\/]+|[^\\/]+)/);
+    printBox('𝐈𝐍𝐒𝐓𝐀𝐋𝐋 𝐏𝐑𝐎𝐁𝐋𝐄𝐌', [
+        ['Problem', 'A required package is missing or broken', C.r],
+        ['Package', pkgMatch ? pkgMatch[1].replace(/\\/g, '/') : 'unknown'],
+        ['Next', 'Restarting. The packages are checked and repaired automatically on start'],
+    ]);
+    return true;
+}
+
+ensureHealthyInstall();
+
+try {
+    await import('dotenv/config');
+    process.chdir(applicationRoot);
+    await import(new URL('./Guru Tech/index.js', import.meta.url));
+} catch (err) {
+    if (explainInstallError(err)) {
+        // Wait a moment so the panel can restart us, and the repair above runs again on the next start.
+        try { fs.rmSync(repairMarker, { force: true }); } catch {}
+        process.exit(1);
+    }
+    throw err;
+}
