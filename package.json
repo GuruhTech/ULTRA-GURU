@@ -1,6 +1,6 @@
 {
   "name": "ultra-guru-root",
-  "version": "1.2.32",
+  "version": "1.2.33",
   "description": "ULTRA GURU WhatsApp multi-device bot based on ULTRA GURU",
   "main": "index.js",
   "type": "module",
