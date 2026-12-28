@@ -17,7 +17,7 @@
 
 ## 2. DOWNLOAD ZIP (Panel Users)
 
-[![Download ZIP](https://img.shields.io/badge/DOWNLOAD%20ZIP-4169E1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GuruhTech/ULTRA-GURU/archive/refs/heads/main.zip)
+[![Download ZIP](https://img.shields.io/badge/DOWNLOAD%20ZIP-4169E1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GuruhTech/ULTRA-GURU/archive/refs/tags/v1.2.33.zip)
 
 ## 3. GET SESSION ID
 
