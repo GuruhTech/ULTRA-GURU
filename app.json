@@ -1,0 +1,53 @@
+{
+  "name": "ULTRA GURU",
+  "description": "June-X Ultra WhatsApp bot with media, utility, AI, game, and administration commands.",
+  "repository": "https://github.com/GuruhTech/ULTRA-GURU",
+  "logo": "https://raw.githubusercontent.com/GuruhTech/ULTRA-GURU/main/Guru%20Tech/ultra-guru.jpg",
+  "keywords": [
+    "whatsapp-bot",
+    "nodejs",
+    "baileys",
+    "automation"
+  ],
+  "stack": "heroku-24",
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "env": {
+    "SESSION_SERVER_URL": {
+      "description": "Guru pairing server used to download GURU~ session credentials.",
+      "required": false,
+      "value": "https://ultra-guru-pair-1.onrender.com"
+    },
+    "PAIRING_NUMBER": {
+      "description": "WhatsApp phone number used for pairing, including country code and digits only.",
+      "required": false
+    },
+    "OWNER_NUMBER": {
+      "description": "Bot owner phone number, including country code and digits only.",
+      "required": false
+    },
+    "SESSION_ID": {
+      "description": "Guru/Black Panther-compatible session token or direct /session/<id> URL. Get one from the Guru pairing page.",
+      "required": true,
+      "value": ""
+    },
+    "PREFIX": {
+      "description": "Command prefix used by the bot.",
+      "required": false,
+      "value": "."
+    },
+    "WEB_PASSWORD": {
+      "description": "Password for the optional web chat interface.",
+      "required": false
+    }
+  }
+}
